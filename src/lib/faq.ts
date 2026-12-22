@@ -31,7 +31,7 @@ export const FAQ: Faq[] = [
   {
     q: 'Why video instead of text?',
     home: true,
-    a: 'Because your face and your voice carry what text drops. Tone, hesitation, a laugh, the thing you almost didn’t say. A video from a friend lands differently than two paragraphs. And you don’t have to choose: automatic captions and summaries become available after processing, so you can skim a thread, or catch up somewhere you can’t listen.',
+    a: 'Because your face and your voice carry what text drops. Tone, hesitation, a laugh, the thing you almost didn’t say. A video from a friend lands differently than two paragraphs. When someone enables AI for a recording, captions and summaries can help you catch up somewhere you can’t listen.',
   },
   {
     q: 'I’m not comfortable on camera.',
@@ -44,7 +44,7 @@ export const FAQ: Faq[] = [
   },
   {
     q: 'Do I have to watch everything?',
-    a: 'No. Automatic captions, summaries, tags, and thread titles help you catch up after processing. You can read the gist of a thread in a few seconds and watch the ones that matter. Captions also mean you can follow along with the sound off.',
+    a: 'For recordings whose creators allow AI processing, captions, summaries, tags and thread titles can help you catch up. You can read the gist of a thread in a few seconds and watch the ones that matter. Captions also mean you can follow along with the sound off.',
   },
   {
     q: 'How long can a video be?',
